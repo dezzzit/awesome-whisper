@@ -123,6 +123,7 @@
 - [How to Run Whisper Speech Recognition Model](https://www.assemblyai.com/blog/how-to-run-openais-whisper-speech-recognition-model/) - Explains how to install and run the model, as well as providing a performance analysis comparing Whisper to other models.
 - [Create your own speech to text app using Flask](https://blog.paperspace.com/whisper-openai-flask-application-deployment/) - The tutorial demonstrates Whisper's speech-to-text model, with a demo on running it in a Gradient Notebook and a guide for setting up a Flask app with Gradient Deployments.
 - [Convert Podcasts to Text](https://betterprogramming.pub/openais-whisper-tutorial-42140dd696ee) - Tutorial on the Whisper API with Python for speech-to-text transcription, showcasing GPU's faster transcription and advanced technology.
+- [Self-hosted Whisper with speaker diarization](https://videotoknowledgebase.com/guides/self-hosted-whisper-diarization/) - Covers the components you need on your own hardware and the usual failures, such as running out of GPU memory and misaligned timestamps.
 
 ## Videos
 
